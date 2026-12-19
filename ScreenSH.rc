@@ -1,0 +1,6 @@
+// ScreenSH.rc - zasoby aplikacji: ikona programu
+// (Eksplorator plikow, pasek zadan, Alt+Tab i ikona w trayu)
+//
+// Identyfikator 101 musi byc zgodny z kAppIconId w ScreenSH.cpp.
+
+101 ICON "ScreenSH.ico"
